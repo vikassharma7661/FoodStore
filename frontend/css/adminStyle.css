@@ -1,0 +1,264 @@
+*{
+    margin: 0 0;
+    padding:  0 0;
+    /* background-color: hsla(60, 15%, 54%, 0.60); */
+    /* background-color: red; */
+}
+.item-center{
+    text-align: center;
+}
+.wrapper{
+    width : 80%;
+    margin: 0 auto;
+   
+}
+.text-center{
+    text-align: center;
+}
+.menulist ul li{
+          display: inline;
+          padding: 0 1%;
+               text-decoration : none;
+
+          
+         
+}
+
+.middle-text{
+    font-size: 3rem;
+/* font-weight: 700; */
+}
+
+/* .br{
+border : 1px solid black;
+} */
+.addbtn{
+    width: 30%;
+    border-radius: 30px;
+    border: none;
+}
+.menulist ul{
+    padding: 1%;
+     text-align:center;
+     list-style: none;
+    
+
+}
+
+.menucontent{
+    background-color: rgba(161, 207, 161, 0.4);
+     width: 80%;
+     margin: 0 auto;
+     border: 500px;
+
+}
+.menubox{
+    text-align: center;
+    width: 20%;
+    border-radius: 10px;
+    padding: 2% 1%;
+        background-color: white;
+        float: left;
+        margin : 0.5% 1.5%;
+
+}
+.menucontent h1{
+    padding: 1% 1.2%;
+}
+
+.clearfix{
+    clear: both;
+    float: none;
+}
+.catcount{
+    padding: 1% 0;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+ .btn1{
+    padding: 1%;
+    background-color: blue;
+    color:  white;
+    border-radius: 2px;
+
+
+}
+
+.btn1Hover:hover{
+    background-color: red;
+}
+
+
+.admintb{
+    width: 90%;
+    margin: 1% auto;
+    padding; 1%
+    float: left;
+}
+.admintb tr th{
+    border-bottom: 1px solid black;
+    text-align: left;
+}
+.admintb tr td{
+        padding: 1%;
+}
+.deletebtn{
+    border: none;
+    padding: 2% 4%;
+    border-radius: 5px;
+    background-color: red;
+    
+}
+.up-delbtn{
+    margin-right: 40px;
+}
+
+.admintb tr th{
+    text-align: center;
+}
+.admintb tr td{
+     text-align: center;
+}
+.deletebtn a{
+    text-decoration: none;
+        color: white;
+
+}
+.updatebtn a{
+ text-decoration: none;
+        color: white;
+}
+.updatebtn{
+ border: none;
+    padding: 2% 4%;
+    color: white;
+    border-radius: 5px;
+    background-color: red;
+
+    }
+ 
+/* 
+.tbl-addadmin{
+    padding: 1%;
+    width: 100%;
+    text-align: center;
+    
+}
+.tbl-addadmin td{
+    padding: 1%;
+    width: %;
+}
+.tbl-addadmin td input{
+    padding:1%;
+    border: none;
+    border-radius: 3px;
+    width: 50%;
+}
+
+.tbl-addadmin td input[type="submit"]{
+    width: 40%;
+    padding: 1%;
+    border: none;
+        border-radius: 5px;
+        background-color: red;
+        margin: 1% auto;
+
+}
+
+
+.tbl-addadmin{
+    margin: 0 auto;
+}
+. */
+
+
+
+
+/* wrapper */
+/* .wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+} */
+
+/* form */
+/* .wrapper form{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+} */
+
+/* table */
+.tbl-addadmin{
+    width: 60%;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    
+    border-spacing: 0 15px;
+}
+
+/* labels */
+.label-add{
+    font-weight: bold;
+    text-align: right;
+    padding-right: 15px;
+}
+
+/* inputs */
+.tb-in{
+    width: 63%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.tb-in:focus{
+    border-color: red;
+}
+
+/* submit button */
+.tbl-addadmin input[type="submit"]{
+    width: 55%;
+    padding: 10px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0 auto;
+    display: block;
+}
+
+.tbl-addadmin input[type="submit"]:hover{
+    background: darkred;
+}
+
+.login-cont{
+    width: 20%;
+    border : 1px solid red;
+    margin : 20% auto;
+    border-radius: 20px;
+    padding: 4% 2%;
+}
+.padding-bottom{
+    padding-bottom: 4%;
+}
+
+.error-alert{
+    padding: 2%;
+    color: red;
+    text-size: 30px;
+    text-align: center;
+}
+.success-alert{
+     padding: 2%;
+    color: green;
+    text-size: 30px;
+    text-align: center;
+}
